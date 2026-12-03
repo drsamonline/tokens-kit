@@ -1,5 +1,11 @@
 # tokens-kit
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="tokens-kit — The Lobe UI token set as data: 121 colour names, 187 values per mode, sizes and shadows — generated from lobe-mygo, opt-in only." width="100%">
+</p>
+<!-- visual:end -->
+
 **Colour, size, shadow — and motion.** This kit absorbed `motion-kit` on 2026-11-12: the springs, easings and transition presets live here as `T.motion.*`, because a token set without its motion is half a design system.
 
 [![live](https://img.shields.io/badge/live-online-22c55e)](https://drsamonline.github.io/tokens-kit/)

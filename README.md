@@ -2,7 +2,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="tokens-kit — The Lobe UI token set as data: 121 colour names, 187 values per mode, sizes and shadows — generated from lobe-mygo, opt-in only." width="100%">
+  <img src="assets/readme/card.svg" alt="tokens-kit: The Lobe UI token set as data: 121 colour names, 187 values per mode, sizes and shadows - generated from lobe-mygo, opt-in only." width="100%">
 </p>
 <!-- visual:end -->
 
